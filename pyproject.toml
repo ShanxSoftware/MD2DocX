@@ -12,7 +12,7 @@ license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Jakob Shanks" }]
 dependencies = [
   "python-docx==1.2.0",
-  "markdown-it-py==4.2.0",
+  "markdown-it-py==4.4.0",
 ]
 
 [project.optional-dependencies]
