@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2docx"
+version = "0.1.0"
+description = "Markdown to Word and Word to Markdown with comments"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "LicenseRef-MITNC-1.0" }
+authors = [{ name = "Jakob Shanks" }]
+dependencies = [
+  "python-docx==1.2.0",
+  "markdown-it-py==4.2.0",
+]
+
+[project.optional-dependencies]
+svg = [
+  "svglib==2.2.0",
+  "reportlab==5.0.1",
+  "rlPyCairo==0.4.0",
+  "pycairo==1.29.1",
+]
+dev = [
+  "pytest==9.1.1",
+  "svglib==2.2.0",
+  "reportlab==5.0.1",
+  "rlPyCairo==0.4.0",
+  "pycairo==1.29.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.scripts]
+md2docx = "md2docx.cli:main"
+docx2md = "docx2md.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

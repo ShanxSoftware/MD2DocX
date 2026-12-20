@@ -1,0 +1,65 @@
+name: Bug report
+description: Unexpected md2docx or docx2md error (traceback on stderr)
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for **unexpected** errors (the stderr blob that includes a traceback and a link here).
+
+        Do **not** file a bug for expected failures: missing files, missing Word styles, leftover `{{TOKEN}}` fields, or invalid JSON — unless the error message itself is wrong.
+
+        Do not attach branded `.dotx` files.
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The exact command you ran.
+      placeholder: python -m md2docx --template templates/psychoedu.dotx --input examples/sample.md --output exports/sample.docx
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `python -m md2docx --version` or `python -m docx2md --version`.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+    validations:
+      required: true
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Traceback
+      description: Paste the full stderr traceback.
+      render: shell
+    validations:
+      required: true
+  - type: dropdown
+    id: template
+    attributes:
+      label: Template name
+      description: Name only — do not attach the brand file.
+      options:
+        - psychoedu
+        - academic
+        - ministerial
+        - custom
+    validations:
+      required: true
+  - type: textarea
+    id: markdown
+    attributes:
+      label: Reduced Markdown sample
+      description: Optional. Enough to reproduce; strip anything confidential.

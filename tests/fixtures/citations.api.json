@@ -1,0 +1,37 @@
+{
+  "items": {
+    "adler2020": {
+      "key": "AAAA0001",
+      "library": { "type": "user", "id": 42 },
+      "data": {
+        "itemType": "journalArticle",
+        "title": "Synthetic attention scale",
+        "creators": [{ "creatorType": "author", "firstName": "Ada", "lastName": "Adler" }],
+        "date": "2020",
+        "publicationTitle": "Journal of Synthetic Measures"
+      }
+    },
+    "beck2019": {
+      "key": "BBBB0002",
+      "library": { "type": "user", "id": 42 },
+      "data": {
+        "itemType": "book",
+        "title": "A test handbook",
+        "creators": [{ "creatorType": "author", "firstName": "Bo", "lastName": "Beck" }],
+        "date": "2019",
+        "publisher": "Sample Press"
+      }
+    },
+    "cole2021": {
+      "key": "CCCC0003",
+      "library": { "type": "user", "id": 42 },
+      "data": {
+        "itemType": "journalArticle",
+        "title": "Markers in samples",
+        "creators": [{ "creatorType": "author", "firstName": "C.", "lastName": "Cole" }],
+        "date": "2021",
+        "publicationTitle": "Samples Quarterly"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "styles": {
+    "Heading 1": {
+      "font": "Calibri",
+      "size_pt": 16,
+      "bold": true,
+      "colour": "#1F4E79",
+      "space_before_pt": 12,
+      "space_after_pt": 6,
+      "line_spacing": 1.15
+    },
+    "Heading 2": {
+      "font": "Calibri",
+      "size_pt": 13,
+      "bold": true,
+      "colour": "#2E75B6",
+      "space_before_pt": 10,
+      "space_after_pt": 4,
+      "line_spacing": 1.15
+    },
+    "Heading 3": {
+      "font": "Calibri",
+      "size_pt": 12,
+      "bold": true,
+      "colour": "#5B9BD5",
+      "space_before_pt": 8,
+      "space_after_pt": 4,
+      "line_spacing": 1.15
+    },
+    "Normal": {
+      "font": "Calibri",
+      "size_pt": 11,
+      "bold": false,
+      "italic": false,
+      "colour": "#222222",
+      "space_before_pt": 0,
+      "space_after_pt": 8,
+      "line_spacing": 1.15
+    }
+  }
+}

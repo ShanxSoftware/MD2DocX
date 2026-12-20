@@ -1,0 +1,53 @@
+{
+  "items": {
+    "adler2020": {
+      "id": "http://zotero.org/users/local/1/items/AAAA0001",
+      "type": "article-journal",
+      "title": "Synthetic attention scale",
+      "author": [{ "family": "Adler", "given": "Ada" }],
+      "issued": { "date-parts": [[2020]] },
+      "container-title": "Journal of Synthetic Measures",
+      "volume": "4",
+      "issue": "1",
+      "page": "10-20",
+      "citation-key": "adler2020",
+      "custom": {
+        "uri": "http://zotero.org/users/42/items/AAAA0001",
+        "itemID": 101
+      }
+    },
+    "beck2019": {
+      "id": "http://zotero.org/users/local/1/items/BBBB0002",
+      "type": "book",
+      "title": "A test handbook",
+      "author": [{ "family": "Beck", "given": "Bo" }],
+      "issued": { "date-parts": [[2019]] },
+      "publisher": "Sample Press",
+      "citation-key": "beck2019",
+      "custom": {
+        "uri": "http://zotero.org/users/42/items/BBBB0002",
+        "itemID": 102
+      }
+    },
+    "cole2021": {
+      "id": "http://zotero.org/users/local/1/items/CCCC0003",
+      "type": "article-journal",
+      "title": "Markers in samples",
+      "author": [{ "family": "Cole", "given": "C." }],
+      "issued": { "date-parts": [[2021]] },
+      "container-title": "Samples Quarterly",
+      "volume": "2",
+      "page": "4-9",
+      "citation-key": "cole2021",
+      "custom": {
+        "uri": "http://zotero.org/users/42/items/CCCC0003",
+        "itemID": 103
+      }
+    }
+  },
+  "bibliography": {
+    "adler2020": "Adler, A. (2020). Synthetic attention scale. Journal of Synthetic Measures, 4(1), 10-20.",
+    "beck2019": "Beck, B. (2019). A test handbook. Sample Press.",
+    "cole2021": "Cole, C. (2021). Markers in samples. Samples Quarterly, 2, 4-9."
+  }
+}
