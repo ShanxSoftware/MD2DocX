@@ -23,7 +23,7 @@ svg = [
   "pycairo==1.29.1",
 ]
 dev = [
-  "pytest==9.1.1",
+  "pytest==9.2.0",
   "svglib==2.2.0",
   "reportlab==5.0.1",
   "rlPyCairo==0.4.0",
