@@ -20,14 +20,14 @@ svg = [
   "svglib==2.2.0",
   "reportlab==5.0.1",
   "rlPyCairo==0.4.0",
-  "pycairo==1.29.1",
+  "pycairo==1.29.2",
 ]
 dev = [
   "pytest==9.1.1",
   "svglib==2.2.0",
   "reportlab==5.0.1",
   "rlPyCairo==0.4.0",
-  "pycairo==1.29.1",
+  "pycairo==1.29.2",
 ]
 
 [tool.pytest.ini_options]
