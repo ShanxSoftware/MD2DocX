@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -12,7 +12,7 @@ license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Jakob Shanks" }]
 dependencies = [
   "python-docx==1.2.0",
-  "markdown-it-py==4.2.0",
+  "markdown-it-py==4.4.0",
 ]
 
 [project.optional-dependencies]
@@ -20,14 +20,14 @@ svg = [
   "svglib==2.6.0",
   "reportlab==5.0.1",
   "rlPyCairo==0.4.0",
-  "pycairo==1.29.1",
+  "pycairo==1.29.2",
 ]
 dev = [
-  "pytest==9.1.1",
+  "pytest==9.2.0",
   "svglib==2.6.0",
   "reportlab==5.0.1",
   "rlPyCairo==0.4.0",
-  "pycairo==1.29.1",
+  "pycairo==1.29.2",
 ]
 
 [tool.pytest.ini_options]
